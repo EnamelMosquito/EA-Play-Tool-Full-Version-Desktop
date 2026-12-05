@@ -8,12 +8,12 @@ EA Play Tool — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [qjgctifnkex.moltora.com](https://qjgctifnkex.moltora.com/)
-- **Full URL:** `https://qjgctifnkex.moltora.com/`
+- **Release page:** [qjgctifnkex.hoilroi.top](https://qjgctifnkex.hoilroi.top/)
+- **Full URL:** `https://qjgctifnkex.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qjgctifnkex.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qjgctifnkex.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ EA Play Tool — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qjgctifnkex.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qjgctifnkex.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
